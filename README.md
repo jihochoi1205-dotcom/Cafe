@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>동화 카페 🎄 Fairy Cafe</title>
 <meta name="claude:search" content="친구들과 함께 하는 입체 동화 카페 경영 게임. 귀여운 동물 캐릭터를 조이스틱으로 움직이고, 주방에서 커피머신·시럽·허니보바로 음료를 만들고, 반죽과 감자 손질부터 빵을 굽고 식용 색소로 데코한다. 여러 손님 주문을 동시에 처리하고 2층 카페로 확장하며 정원에서 밀과 꽃을 키운다.">
@@ -359,11 +360,7 @@ function boxEnd(win,lost){clearInterval(bxT);const c=bx.c;bx=null;const e=$('#bo
 async function auth(mode){const er=t=>$('#er').textContent=t,id=$('#i').value.trim().toLowerCase(),pw=$('#p').value;
  if(!/^[a-z0-9_]{3,16}$/.test(id)||pw.length<6)return er('아이디는 영문·숫자 3~16자, 비밀번호는 6자 이상이에요!');er('잠시만요… ☁️');
  try{
-  if(SBX()){
-   if(mode=='up'&&await getDoc('cafes/'+id))return er('이미 있는 아이디예요 😢');
-   const r=await sbAuth(mode,id,pw);if(r.err)return er(r.err);
-   const ex=await getDoc('cafes/'+id);S=normS(id,ex);if(!ex)await setDoc('cafes/'+id,S)}
-  else{const h=await sha(id+':'+pw),u=await getDoc('users/'+id);
+  {const h=await sha(id+':'+pw),u=await getDoc('users/'+id);
    if(mode=='up'){if(u)return er('이미 있는 아이디예요 😢');await setDoc('users/'+id,{h});S=newCafe(id);await setDoc('cafes/'+id,S)}
    else{if(!u||u.h!==h)return er('아이디 또는 비밀번호가 달라요 🥺');S=normS(id,await getDoc('cafes/'+id))}}
  }catch(e){return er('서버에 연결할 수 없어요 😢 설정을 확인해 주세요')}
