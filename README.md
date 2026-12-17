@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>동화 카페 🎄 Fairy Cafe</title>
 <meta name="claude:search" content="친구들과 함께 하는 입체 동화 카페 경영 게임. 귀여운 동물 캐릭터를 조이스틱으로 움직이고, 주방에서 커피머신·시럽·허니보바로 음료를 만들고, 반죽과 감자 손질부터 빵을 굽고 식용 색소로 데코한다. 여러 손님 주문을 동시에 처리하고 2층 카페로 확장하며 정원에서 밀과 꽃을 키운다.">
